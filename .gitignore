@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+.venv/
+venv/
+
+# Env & local outputs
+.env
+output/
+temp/
+*.pptx
+!src/assets/blank_clean.pptx
+
+# Optional local 4K upscaler runtimes & weights (download separately)
+upscayl/bin/
+upscayl/models/
+realesrgan/

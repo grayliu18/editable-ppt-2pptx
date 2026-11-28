@@ -1,0 +1,11 @@
+pillow
+opencv-python-headless
+numpy
+requests
+python-pptx
+paddlepaddle
+paddleocr==3.7.0
+paddlex[ocr]==3.7.2
+PyMuPDF
+# Local IOPaint service can be installed in this env or a separate venv (set IOPAINT_PYTHON):
+# iopaint

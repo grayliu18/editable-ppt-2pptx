@@ -1,0 +1,14 @@
+[project]
+name = "2pptx"
+version = "0.1.0"
+description = "将图片、截图和 PDF 转为文字可编辑的 PowerPoint（PPTX），支持 OCR、高清导出、文本框合并和 AI 无痕去字。"
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.10"
+
+[project.urls]
+Homepage = "https://2pptx.com"
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]
