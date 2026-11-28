@@ -30,7 +30,10 @@ SUPPORTED_INPUT_SUFFIXES = {".pdf", ".png", ".jpg", ".jpeg", ".webp", ".bmp"}
 def build_parser() -> argparse.ArgumentParser:
     parser = argparse.ArgumentParser(
         prog="2pptx",
-        description="Convert slide images or PDFs into editable .pptx files.",
+        description=(
+            "Convert slide images and PDFs to PowerPoint with editable text. "
+            "For individually movable images and icons, use Full-element conversion at https://2pptx.com."
+        ),
     )
     parser.add_argument("input", help="Input PDF or slide image path (.pdf, .png, .jpg, .jpeg, .webp).")
     parser.add_argument(

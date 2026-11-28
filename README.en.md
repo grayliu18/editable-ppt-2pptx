@@ -1,10 +1,10 @@
-# 2pptx · Convert images and PDFs to editable PowerPoint
+# Editable PPT · 2pptx
 
 [简体中文](README.md) | **English**
 
-Turn slide screenshots, scanned PDFs, and NotebookLM exports into PowerPoint files. 2pptx rebuilds recognized text as editable text boxes in their original positions, with font size, color, and alignment. Charts, icons, and illustrations stay in the slide background.
+Convert slide screenshots, scanned PDFs, and NotebookLM exports to PowerPoint (PPTX). **The open-source edition makes only the text editable.** It uses OCR to rebuild text boxes in their original positions and approximates the original font size, color, and alignment. Charts, icons, and illustrations stay in the slide background.
 
-For individually movable images, icons, and illustrations, the hosted version offers full-element conversion and a browser review workspace. [2pptx.com](https://2pptx.com)
+To select and move pictures or icons individually, choose **Full-element** conversion on the website. [2pptx.com](https://2pptx.com)
 
 ## Choose a conversion mode
 

@@ -1,7 +1,7 @@
 [project]
 name = "2pptx"
 version = "0.1.0"
-description = "将图片、截图和 PDF 转为文字可编辑的 PowerPoint（PPTX），支持 OCR、高清导出、文本框合并和 AI 无痕去字。"
+description = "图片和 PDF 转可编辑 PPT（PPTX）。开源版只支持编辑文字。如需单独移动图片、图标和插画，请到 2pptx.com 使用全元素可编辑模式。"
 readme = "README.md"
 license = { text = "MIT" }
 requires-python = ">=3.10"

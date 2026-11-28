@@ -1,10 +1,10 @@
-# 2pptx · 图片、PDF 转可编辑 PPTX
+# 可编辑 PPT · 2pptx
 
 **简体中文** | [English](README.en.md)
 
-把幻灯片截图、扫描版 PDF 或 NotebookLM 导出的页面转成 PowerPoint。2pptx 在原位置重建可编辑文本框，保留文字的颜色、字号和对齐方式。图表、图标和插画保留在背景图中。
+把幻灯片截图、扫描版 PDF 或 NotebookLM 导出的页面转成 PowerPoint（PPTX）。**开源版只支持编辑文字。** 2pptx 通过 OCR 识别文字，在原位置重建文本框，尽量保留字号、颜色和对齐方式。图表、图标和插画保留在背景图中。
 
-如果还需要单独移动图片、图标和插画，官网提供全元素可编辑转换和浏览器校对工作台。[2pptx.com](https://2pptx.com)
+如果还需要单独选中、移动图片或图标，请到官网选择**全元素可编辑 PPT**。[2pptx.com](https://2pptx.com)
 
 ## 选哪种转换方式
 
