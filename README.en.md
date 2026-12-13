@@ -4,7 +4,9 @@
 
 Convert slide screenshots, scanned PDFs, and NotebookLM exports to PowerPoint (PPTX). **The open-source edition makes only the text editable.** It uses OCR to rebuild text boxes in their original positions and approximates the original font size, color, and alignment. Charts, icons, and illustrations stay in the slide background.
 
-To select and move pictures or icons individually, choose **Full-element** conversion on the website. [2pptx.com](https://2pptx.com)
+Use the open-source edition to fix a heading or label. To move an icon separately from its background, try the paid **Full-element** mode on [2pptx.com](https://2pptx.com/).
+
+[Compare three conversions of the same slide](https://2pptx.com/blog/screenshot-to-editable-powerpoint#hide-clipboard) to see what stays visible when you hide the clipboard illustration. In this [19-second PowerPoint demo](https://2pptx.com/blog/move-one-object-in-a-powerpoint-image#watch), we move a cat along a windowsill and edit a label without moving its icon.
 
 ## Choose a conversion mode
 
